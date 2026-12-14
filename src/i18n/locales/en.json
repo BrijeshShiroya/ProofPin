@@ -1,0 +1,10 @@
+{
+  "home": {
+    "title": "ProofPin",
+    "tagline": "Capture location-stamped photos with GPS coordinates, date, and time to provide reliable proof of work."
+  },
+  "language": {
+    "title": "Language",
+    "system": "System default"
+  }
+}

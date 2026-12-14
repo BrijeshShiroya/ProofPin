@@ -6,47 +6,66 @@ Built with [**React Native**](https://reactnative.dev) and bootstrapped using [`
 
 ## Tech Stack
 
-| Item          | Version                          |
-| ------------- | -------------------------------- |
-| React Native  | 0.89.0 (New Architecture, Hermes) |
-| React         | 19.3.0                           |
-| TypeScript    | 6.0.3                            |
-| Node.js       | >= 22.11.0                       |
+| Item         | Version                           |
+| ------------ | --------------------------------- |
+| React Native | 0.89.0 (New Architecture, Hermes) |
+| React        | 19.3.0                            |
+| TypeScript   | 6.0.3                             |
+| Node.js      | >= 22.11.0                        |
 
 ## Platform Configuration
 
 ### Android
 
-| Setting                   | Value                                      |
-| ------------------------- | ------------------------------------------ |
-| Application ID            | `com.proofpin`                             |
-| Minimum OS (`minSdkVersion`) | API 24 (Android 7.0)                    |
-| Target SDK (`targetSdkVersion`) | API 37                               |
-| Compile SDK (`compileSdkVersion`) | API 37                             |
-| Build Tools               | 37.0.0                                     |
-| NDK                       | 28.2.13676358                              |
-| Kotlin                    | 2.3.21                                     |
-| Gradle                    | 9.4.1                                      |
-| JDK                       | 17                                         |
-| ABIs                      | armeabi-v7a, arm64-v8a, x86, x86_64        |
+| Setting                           | Value                               |
+| --------------------------------- | ----------------------------------- |
+| Application ID                    | `com.proofpin`                      |
+| Minimum OS (`minSdkVersion`)      | API 24 (Android 7.0)                |
+| Target SDK (`targetSdkVersion`)   | API 37                              |
+| Compile SDK (`compileSdkVersion`) | API 37                              |
+| Build Tools                       | 37.0.0                              |
+| NDK                               | 28.2.13676358                       |
+| Kotlin                            | 2.3.21                              |
+| Gradle                            | 9.4.1                               |
+| JDK                               | 17                                  |
+| ABIs                              | armeabi-v7a, arm64-v8a, x86, x86_64 |
 
 Configured in [`android/build.gradle`](./android/build.gradle) and [`android/gradle.properties`](./android/gradle.properties).
 
 ### iOS
 
-| Setting                   | Value                                      |
-| ------------------------- | ------------------------------------------ |
-| Minimum OS (Deployment Target) | iOS 15.1                              |
-| Devices                   | iPhone and iPad                            |
-| Swift                     | 5.0                                        |
+| Setting                        | Value           |
+| ------------------------------ | --------------- |
+| Minimum OS (Deployment Target) | iOS 15.1        |
+| Devices                        | iPhone and iPad |
+| Swift                          | 5.0             |
 
 Configured in [`ios/ProofPin.xcodeproj`](./ios/ProofPin.xcodeproj) and [`ios/Podfile`](./ios/Podfile).
+
+## Localization
+
+Translations use [i18next](https://www.i18next.com/) with [react-i18next](https://react.i18next.com/). The device language is detected with [react-native-localize](https://github.com/zoontek/react-native-localize), and the user's choice is saved with [AsyncStorage](https://github.com/react-native-async-storage/async-storage).
+
+| Language           | Code | File                                                     |
+| ------------------ | ---- | -------------------------------------------------------- |
+| English (fallback) | `en` | [`src/i18n/locales/en.json`](./src/i18n/locales/en.json) |
+| Hindi              | `hi` | [`src/i18n/locales/hi.json`](./src/i18n/locales/hi.json) |
+
+The app follows the device language by default. Users can pick a language in the app, and that choice is remembered between launches.
+
+To add a language:
+
+1. Add `src/i18n/locales/<code>.json` with the same keys as `en.json`.
+2. Register it in `resources` and `SUPPORTED_LANGUAGES` in [`src/i18n/index.ts`](./src/i18n/index.ts).
+3. Add the code to [`android/app/src/main/res/xml/locales_config.xml`](./android/app/src/main/res/xml/locales_config.xml) and to `CFBundleLocalizations` in [`ios/ProofPin/Info.plist`](./ios/ProofPin/Info.plist).
 
 ## Patched Dependencies
 
 [`patch-package`](https://github.com/ds300/patch-package) applies the patches in [`patches/`](./patches) automatically on `npm install` (via the `postinstall` script).
 
 - `react-native-safe-area-context@5.5.2` — removes a legacy-architecture call to `uiManager.uiImplementation`, which no longer exists in React Native 0.89 and breaks the Android build.
+
+`android/build.gradle` also sets `kspVersion = "2.3.15"`. AsyncStorage's built-in KSP version lookup doesn't cover Kotlin 2.3, and without this override the Android build fails.
 
 # Getting Started
 

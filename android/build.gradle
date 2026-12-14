@@ -6,6 +6,8 @@ buildscript {
         targetSdkVersion = 37
         ndkVersion = "28.2.13676358"
         kotlinVersion = "2.3.21"
+        // Used by @react-native-async-storage/async-storage; its built-in KSP lookup predates Kotlin 2.3.
+        kspVersion = "2.3.15"
     }
     repositories {
         google()
