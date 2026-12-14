@@ -106,6 +106,25 @@ After adding or removing a font file, relink the fonts on both platforms:
 npx react-native-asset
 ```
 
+## Android Release Build
+
+Release builds are signed with the upload key `android/app/proofpin-upload.keystore` (ignored by git). Its alias and passwords are read from `~/.gradle/gradle.properties`:
+
+```properties
+PROOFPIN_UPLOAD_STORE_FILE=proofpin-upload.keystore
+PROOFPIN_UPLOAD_KEY_ALIAS=proofpin-upload
+PROOFPIN_UPLOAD_STORE_PASSWORD=...
+PROOFPIN_UPLOAD_KEY_PASSWORD=...
+```
+
+Without these properties, release builds fall back to the debug key. Back up the keystore and its passwords somewhere safe: Play Store updates must be signed with the same key.
+
+```sh
+cd android
+./gradlew app:assembleRelease   # APK: app/build/outputs/apk/release/app-release.apk
+./gradlew app:bundleRelease     # AAB for Google Play: app/build/outputs/bundle/release/app-release.aab
+```
+
 ## Patched Dependencies
 
 [`patch-package`](https://github.com/ds300/patch-package) applies the patches in [`patches/`](./patches) automatically on `npm install` (via the `postinstall` script).

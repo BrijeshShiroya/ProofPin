@@ -46,6 +46,12 @@ class SceneDelegate: RCTDefaultReactNativeFactoryDelegate, UIWindowSceneDelegate
     RCTLinkingManager.scene(scene, continue: userActivity)
   }
 
+  override func customize(_ rootView: RCTRootView) {
+    super.customize(rootView)
+    // Match the launch screen and Splash screen so dark mode doesn't flash black before the first render.
+    rootView.backgroundColor = UIColor(red: 249 / 255, green: 249 / 255, blue: 1, alpha: 1)
+  }
+
   override func bundleURL() -> URL? {
     #if DEBUG
     RCTBundleURLProvider.sharedSettings().jsBundleURL(forBundleRoot: "index")
