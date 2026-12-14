@@ -12,6 +12,7 @@ import { useTranslation } from 'react-i18next';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { version } from '../../package.json';
+import appIcon from '../assets/images/app-icon.png';
 import streetMap from '../assets/images/street-map.png';
 import type { RootStackScreenProps } from '../navigation/types';
 import { isOnboardingComplete } from '../services/onboarding';
@@ -83,7 +84,13 @@ function SplashScreen({ navigation }: RootStackScreenProps<'Splash'>) {
       >
         <View style={styles.brand}>
           <View style={styles.lockup}>
-            <View style={styles.appMark} />
+            <View style={styles.appMark}>
+              <Image
+                accessibilityIgnoresInvertColors
+                source={appIcon}
+                style={styles.appIcon}
+              />
+            </View>
             <View style={styles.titles}>
               <Text style={styles.title}>Proof Pin</Text>
               <Text style={styles.tagline}>{t('splash.tagline')}</Text>
@@ -157,6 +164,12 @@ const styles = StyleSheet.create({
     backgroundColor: colors.primary,
     borderRadius: 20,
     boxShadow: shadows.elevated,
+    height: 96,
+    width: 96,
+  },
+  // Clipped here rather than on appMark so the shadow isn't clipped too.
+  appIcon: {
+    borderRadius: 20,
     height: 96,
     width: 96,
   },
