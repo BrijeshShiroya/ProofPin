@@ -59,6 +59,32 @@ To add a language:
 2. Register it in `resources` and `SUPPORTED_LANGUAGES` in [`src/i18n/index.ts`](./src/i18n/index.ts).
 3. Add the code to [`android/app/src/main/res/xml/locales_config.xml`](./android/app/src/main/res/xml/locales_config.xml) and to `CFBundleLocalizations` in [`ios/ProofPin/Info.plist`](./ios/ProofPin/Info.plist).
 
+## App Flow
+
+Screens are built from the [Figma design](https://www.figma.com/design/OGxxRurTzTieSCWTa3WhJ2/Untitled) and wired with [React Navigation](https://reactnavigation.org/) (native stack).
+
+| Screen      | File                                                                    | Notes                                                                                           |
+| ----------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Splash      | [`SplashScreen.tsx`](./src/screens/SplashScreen.tsx)                    | Routes first-time users to Language, returning users to Permissions or Camera.                  |
+| Language    | [`LanguageScreen.tsx`](./src/screens/LanguageScreen.tsx)                | Applies and saves the chosen language immediately.                                              |
+| Onboarding  | [`OnboardingScreen.tsx`](./src/screens/onboarding/OnboardingScreen.tsx) | Three steps driven by the `step` route param; Skip jumps to Permissions.                        |
+| Permissions | [`PermissionsScreen.tsx`](./src/screens/PermissionsScreen.tsx)          | Requests camera and location via `react-native-permissions`; opens Settings if blocked.         |
+| Camera      | [`CameraScreen.tsx`](./src/screens/camera/CameraScreen.tsx)             | UI only for now; the location stamp uses [`sampleData.ts`](./src/screens/camera/sampleData.ts). |
+
+Onboarding is marked complete once the user reaches the Camera screen, so later launches skip straight past it.
+
+## Fonts and Icons
+
+The design's fonts are bundled from Google Fonts in [`src/assets/fonts`](./src/assets/fonts): Outfit, Geist, Geist Mono, and Material Symbols Outlined (outlined and filled). File names match each font's PostScript name, so the same `fontFamily` works on Android and iOS. Font names are defined in [`src/theme/typography.ts`](./src/theme/typography.ts).
+
+Icons are rendered with the [`Icon`](./src/components/Icon.tsx) component. To add an icon, add its codepoint from the official Material Symbols codepoints file to `GLYPHS`.
+
+After adding or removing a font file, relink the fonts on both platforms:
+
+```sh
+npx react-native-asset
+```
+
 ## Patched Dependencies
 
 [`patch-package`](https://github.com/ds300/patch-package) applies the patches in [`patches/`](./patches) automatically on `npm install` (via the `postinstall` script).

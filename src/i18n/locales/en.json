@@ -1,10 +1,80 @@
 {
-  "home": {
-    "title": "ProofPin",
-    "tagline": "Capture location-stamped photos with GPS coordinates, date, and time to provide reliable proof of work."
+  "splash": {
+    "tagline": "Every Photo. Pinned with Proof",
+    "precise": "Precise.",
+    "reliable": "Reliable.",
+    "authentic": "Authentic.",
+    "version": "App Version {{version}}",
+    "loading": "Initializing camera and location services"
   },
   "language": {
-    "title": "Language",
-    "system": "System default"
+    "title": "Choose Your\nPreferred Language",
+    "subtitle": "Select your native language below. You can change your language anytime from settings.",
+    "englishRegion": "United States • Default",
+    "indianLanguages": "Indian Languages",
+    "continue": "Continue in {{language}}"
+  },
+  "onboarding": {
+    "skip": "Skip",
+    "next": "Next onboarding step",
+    "getStarted": "Get Started",
+    "stepLabel": "Onboarding step {{current}} of {{total}}",
+    "step1": {
+      "title": "Every moment\nhas a place.",
+      "body": "Wherever your day takes you, capture the quiet pride of being there."
+    },
+    "step2": {
+      "title": "Trust, without\nsaying a word.",
+      "body": "Your work speaks for itself—clear, honest, and undeniable."
+    },
+    "step3": {
+      "title": "Ready when you are.",
+      "body": "One tap to pin your story to the map."
+    }
+  },
+  "permissions": {
+    "title": "Enable Required Permissions",
+    "subtitle": "To capture photos with GPS location stamps, we need access to your camera and location.",
+    "camera": {
+      "title": "Camera Access",
+      "body": "Capture photos and videos with location information."
+    },
+    "location": {
+      "title": "Location Access",
+      "body": "Add accurate GPS coordinates & address details to your photos."
+    },
+    "needed": "Needed",
+    "allowed": "Allowed",
+    "agreementPrefix": "By continuing, you agree to our ",
+    "terms": "Terms of Service",
+    "agreementJoin": " and ",
+    "privacy": "Privacy Policy",
+    "agreementSuffix": ".",
+    "allow": "Allow Permissions",
+    "continue": "Continue"
+  },
+  "camera": {
+    "timer": "Timer",
+    "flash": "Flash off",
+    "note": "Add note",
+    "grid": "Grid",
+    "switchCamera": "Switch camera",
+    "settings": "Settings",
+    "gpsLocked": "GPS LOCKED • ±{{accuracy}}m",
+    "aspectRatio": "4:3",
+    "watermark": "Proof Pin",
+    "notePrefix": "Note : {{note}}",
+    "latLong": "Lat {{lat}}° Long {{long}}°",
+    "modes": {
+      "share": "Share photo",
+      "photo": "Photo",
+      "video": "Video",
+      "reports": "Reports"
+    },
+    "preview": "Preview",
+    "editArea": "Edit Area",
+    "storage": "Storage",
+    "template": "Template",
+    "shutter": "Take photo"
   }
 }

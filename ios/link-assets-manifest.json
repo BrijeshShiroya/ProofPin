@@ -1,0 +1,45 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/Geist-Medium.ttf",
+      "sha1": "95ed60291b00be62e5bd21d4a0cdb0bdc73f11f7"
+    },
+    {
+      "path": "src/assets/fonts/Geist-Regular.ttf",
+      "sha1": "b2406d8c1bc813661f88578efe073e17b63a2748"
+    },
+    {
+      "path": "src/assets/fonts/Geist-SemiBold.ttf",
+      "sha1": "036b0e429df1f9e2ee8e3e0ab54b2c214889cd55"
+    },
+    {
+      "path": "src/assets/fonts/GeistMono-Medium.ttf",
+      "sha1": "2f949a7d701d0375fa4ba4635f5ead1aff6d089c"
+    },
+    {
+      "path": "src/assets/fonts/GeistMono-Regular.ttf",
+      "sha1": "9d16a63a63722813f21b4d442252412eb7b59ee0"
+    },
+    {
+      "path": "src/assets/fonts/MaterialSymbolsOutlined-SemiBold.ttf",
+      "sha1": "9b7cb568ce0db52cc31c7ecbdf566636990d6067"
+    },
+    {
+      "path": "src/assets/fonts/MaterialSymbolsOutlinedFilled-Regular.ttf",
+      "sha1": "14d85a1880ee9a48adc91a621d25c150ead69cc0"
+    },
+    {
+      "path": "src/assets/fonts/MaterialSymbolsOutlinedFilled-SemiBold.ttf",
+      "sha1": "bc1bb930c0311a5e9acf7991215199c989dc7e03"
+    },
+    {
+      "path": "src/assets/fonts/Outfit-Bold.ttf",
+      "sha1": "7f80cab803c7eafec1d4deb10ba9a9699a9af552"
+    },
+    {
+      "path": "src/assets/fonts/Outfit-SemiBold.ttf",
+      "sha1": "7b4dd31fa1c9ada8f879b12f2fff5663115734d2"
+    }
+  ]
+}

@@ -8,10 +8,21 @@
 
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-ProofPin.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-ProofPin.a */; };
+		13131007321540458C5C5396 /* Geist-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5EE5A6207D4D430DA79E941F /* Geist-SemiBold.ttf */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		148CE816C96128D0516F0F18 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		16BF2D17A94C482E9CA3C689 /* GeistMono-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 984D4EF5B89A4154BCE6CFF3 /* GeistMono-Medium.ttf */; };
+		1F2E5DC1B20C4B2F82C8B094 /* GeistMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B82A2E74963A43A6AD442818 /* GeistMono-Regular.ttf */; };
+		21BD08B6C5D7462F86CCBADB /* Geist-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7F4FA897DF654A3F8DAD7BCE /* Geist-Regular.ttf */; };
+		223D3F4A5FDD4BF5A563AFB4 /* Outfit-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FBC3105073CB44BF803DE943 /* Outfit-Bold.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EE2CA45674006654EF /* SceneDelegate.swift */; };
+		7B5FB4D233DE45A0BDAE1750 /* Geist-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4F399176C7BA4E8789C53DF6 /* Geist-Medium.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		9B3C1B73F15049F488F5F30C /* Outfit-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D5CEA0681BA0468BA2556557 /* Outfit-SemiBold.ttf */; };
+		C40EAE266AB6410CA6D73D6F /* MaterialSymbolsOutlinedFilled-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CE7D2B7204BF42E9AED0383B /* MaterialSymbolsOutlinedFilled-SemiBold.ttf */; };
+		D887F5C66D144D169D4777F3 /* MaterialSymbolsOutlinedFilled-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 275A73D9E0F641F7B23214B0 /* MaterialSymbolsOutlinedFilled-Regular.ttf */; };
+		E7F87D1F6510484D84398D18 /* MaterialSymbolsOutlined-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 610E66A5DDB549738F267012 /* MaterialSymbolsOutlined-SemiBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,13 +30,23 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = ProofPin/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ProofPin/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = ProofPin/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		275A73D9E0F641F7B23214B0 /* MaterialSymbolsOutlinedFilled-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "MaterialSymbolsOutlinedFilled-Regular.ttf"; path = "../src/assets/fonts/MaterialSymbolsOutlinedFilled-Regular.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-ProofPin.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ProofPin.debug.xcconfig"; path = "Target Support Files/Pods-ProofPin/Pods-ProofPin.debug.xcconfig"; sourceTree = "<group>"; };
+		4F399176C7BA4E8789C53DF6 /* Geist-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Geist-Medium.ttf"; path = "../src/assets/fonts/Geist-Medium.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-ProofPin.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ProofPin.release.xcconfig"; path = "Target Support Files/Pods-ProofPin/Pods-ProofPin.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-ProofPin.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ProofPin.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5EE5A6207D4D430DA79E941F /* Geist-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Geist-SemiBold.ttf"; path = "../src/assets/fonts/Geist-SemiBold.ttf"; sourceTree = "<group>"; };
+		610E66A5DDB549738F267012 /* MaterialSymbolsOutlined-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "MaterialSymbolsOutlined-SemiBold.ttf"; path = "../src/assets/fonts/MaterialSymbolsOutlined-SemiBold.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ProofPin/AppDelegate.swift; sourceTree = "<group>"; };
 		761780EE2CA45674006654EF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = ProofPin/SceneDelegate.swift; sourceTree = "<group>"; };
+		7F4FA897DF654A3F8DAD7BCE /* Geist-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Geist-Regular.ttf"; path = "../src/assets/fonts/Geist-Regular.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ProofPin/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		984D4EF5B89A4154BCE6CFF3 /* GeistMono-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "GeistMono-Medium.ttf"; path = "../src/assets/fonts/GeistMono-Medium.ttf"; sourceTree = "<group>"; };
+		B82A2E74963A43A6AD442818 /* GeistMono-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "GeistMono-Regular.ttf"; path = "../src/assets/fonts/GeistMono-Regular.ttf"; sourceTree = "<group>"; };
+		CE7D2B7204BF42E9AED0383B /* MaterialSymbolsOutlinedFilled-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "MaterialSymbolsOutlinedFilled-SemiBold.ttf"; path = "../src/assets/fonts/MaterialSymbolsOutlinedFilled-SemiBold.ttf"; sourceTree = "<group>"; };
+		D5CEA0681BA0468BA2556557 /* Outfit-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Outfit-SemiBold.ttf"; path = "../src/assets/fonts/Outfit-SemiBold.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		FBC3105073CB44BF803DE943 /* Outfit-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Outfit-Bold.ttf"; path = "../src/assets/fonts/Outfit-Bold.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,6 +61,24 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0DF6C51BBA4844C2B6EDE146 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4F399176C7BA4E8789C53DF6 /* Geist-Medium.ttf */,
+				7F4FA897DF654A3F8DAD7BCE /* Geist-Regular.ttf */,
+				5EE5A6207D4D430DA79E941F /* Geist-SemiBold.ttf */,
+				984D4EF5B89A4154BCE6CFF3 /* GeistMono-Medium.ttf */,
+				B82A2E74963A43A6AD442818 /* GeistMono-Regular.ttf */,
+				610E66A5DDB549738F267012 /* MaterialSymbolsOutlined-SemiBold.ttf */,
+				FBC3105073CB44BF803DE943 /* Outfit-Bold.ttf */,
+				D5CEA0681BA0468BA2556557 /* Outfit-SemiBold.ttf */,
+				275A73D9E0F641F7B23214B0 /* MaterialSymbolsOutlinedFilled-Regular.ttf */,
+				CE7D2B7204BF42E9AED0383B /* MaterialSymbolsOutlinedFilled-SemiBold.ttf */,
+			);
+			name = Resources;
+			path = "";
+			sourceTree = "<group>";
+		};
 		13B07FAE1A68108700A75B9A /* ProofPin */ = {
 			isa = PBXGroup;
 			children = (
@@ -77,6 +116,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				0DF6C51BBA4844C2B6EDE146 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -162,6 +202,17 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				7B5FB4D233DE45A0BDAE1750 /* Geist-Medium.ttf in Resources */,
+				21BD08B6C5D7462F86CCBADB /* Geist-Regular.ttf in Resources */,
+				13131007321540458C5C5396 /* Geist-SemiBold.ttf in Resources */,
+				16BF2D17A94C482E9CA3C689 /* GeistMono-Medium.ttf in Resources */,
+				1F2E5DC1B20C4B2F82C8B094 /* GeistMono-Regular.ttf in Resources */,
+				E7F87D1F6510484D84398D18 /* MaterialSymbolsOutlined-SemiBold.ttf in Resources */,
+				223D3F4A5FDD4BF5A563AFB4 /* Outfit-Bold.ttf in Resources */,
+				9B3C1B73F15049F488F5F30C /* Outfit-SemiBold.ttf in Resources */,
+				D887F5C66D144D169D4777F3 /* MaterialSymbolsOutlinedFilled-Regular.ttf in Resources */,
+				C40EAE266AB6410CA6D73D6F /* MaterialSymbolsOutlinedFilled-SemiBold.ttf in Resources */,
+				148CE816C96128D0516F0F18 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -374,6 +425,10 @@
 				);
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -381,8 +436,13 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				PODFILE_DIR = "$(SRCROOT)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				USE_HERMES = true;
 			};
 			name = Debug;
 		};
@@ -439,6 +499,10 @@
 					"\"$(inherited)\"",
 				);
 				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -446,8 +510,12 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				PODFILE_DIR = "$(SRCROOT)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;

@@ -3,14 +3,13 @@
  */
 
 import { useEffect, useState } from 'react';
-import { StatusBar, useColorScheme } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { initLanguage } from './src/i18n';
-import HomeScreen from './src/screens/HomeScreen';
+import RootNavigator from './src/navigation/RootNavigator';
 
 function App() {
-  const isDarkMode = useColorScheme() === 'dark';
   const [languageReady, setLanguageReady] = useState(false);
 
   useEffect(() => {
@@ -19,8 +18,11 @@ function App() {
 
   return (
     <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      {languageReady && <HomeScreen />}
+      {languageReady && (
+        <NavigationContainer>
+          <RootNavigator />
+        </NavigationContainer>
+      )}
     </SafeAreaProvider>
   );
 }

@@ -19,12 +19,40 @@ export type LanguagePreference = LanguageCode | 'system';
 
 export const FALLBACK_LANGUAGE: LanguageCode = 'en';
 
-/** Language names are shown in their own script so users can always find their language. */
-export const SUPPORTED_LANGUAGES: { code: LanguageCode; nativeName: string }[] =
-  [
-    { code: 'en', nativeName: 'English' },
-    { code: 'hi', nativeName: 'हिन्दी' },
-  ];
+export type LanguageInfo = {
+  code: LanguageCode;
+  /** Shown in the language's own script so users can always find their language. */
+  nativeName: string;
+  englishName: string;
+  /** Short mark shown in the language's badge. */
+  badge: string;
+  /** Regional languages are listed under the "Indian Languages" group. */
+  group: 'global' | 'indian';
+};
+
+export const SUPPORTED_LANGUAGES: LanguageInfo[] = [
+  {
+    code: 'en',
+    nativeName: 'English',
+    englishName: 'English',
+    badge: 'EN',
+    group: 'global',
+  },
+  {
+    code: 'hi',
+    nativeName: 'हिन्दी',
+    englishName: 'Hindi',
+    badge: 'हि',
+    group: 'indian',
+  },
+];
+
+export function getLanguageInfo(code: string): LanguageInfo {
+  return (
+    SUPPORTED_LANGUAGES.find(lang => lang.code === code) ??
+    SUPPORTED_LANGUAGES[0]
+  );
+}
 
 const STORAGE_KEY = 'proofpin.language';
 
