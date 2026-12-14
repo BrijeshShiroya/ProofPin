@@ -66,7 +66,11 @@ function IndianLanguageRow({ language, selected, onSelect }: RowProps) {
   );
 }
 
-function LanguageScreen({ navigation }: RootStackScreenProps<'Language'>) {
+function LanguageScreen({
+  navigation,
+  route,
+}: RootStackScreenProps<'Language'>) {
+  const fromSettings = route.params?.fromSettings ?? false;
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
   const [selected, setSelected] = useState<LanguageCode>(
@@ -177,7 +181,11 @@ function LanguageScreen({ navigation }: RootStackScreenProps<'Language'>) {
           label={t('language.continue', {
             language: getLanguageInfo(selected).nativeName,
           })}
-          onPress={() => navigation.navigate('Onboarding', { step: 0 })}
+          onPress={() =>
+            fromSettings
+              ? navigation.goBack()
+              : navigation.navigate('Onboarding', { step: 0 })
+          }
         />
       </FooterDock>
     </View>

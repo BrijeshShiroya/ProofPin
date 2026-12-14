@@ -13,3 +13,16 @@ index b29e787..e52c7c3 100644
            waitForReactLayout()
          }
        }
+diff --git a/node_modules/react-native-safe-area-context/ios/RNCSafeAreaProvider.m b/node_modules/react-native-safe-area-context/ios/RNCSafeAreaProvider.m
+index b5b7bef..cccdbf5 100644
+--- a/node_modules/react-native-safe-area-context/ios/RNCSafeAreaProvider.m
++++ b/node_modules/react-native-safe-area-context/ios/RNCSafeAreaProvider.m
+@@ -3,7 +3,7 @@
+ #import <React/RCTBridge.h>
+ #import <React/RCTEventDispatcher.h>
+ #import <React/RCTUIManager.h>
+-#import "RCTUIManagerObserverCoordinator.h"
++#import <React/RCTUIManagerObserverCoordinator.h>
+ #import "RNCOnInsetsChangeEvent.h"
+ #import "RNCSafeAreaUtils.h"
+ 

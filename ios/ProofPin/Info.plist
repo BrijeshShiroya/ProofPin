@@ -80,6 +80,10 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>ProofPin saves your location-stamped photos to your photo library.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>ProofPin saves your location-stamped photos to a ProofPin album in your photo library.</string>
 	<key>NSCameraUsageDescription</key>
 	<string>ProofPin uses the camera to capture location-stamped photos as proof of work.</string>
 	<key>UIAppFonts</key>

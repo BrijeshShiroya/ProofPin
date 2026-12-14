@@ -63,15 +63,36 @@ To add a language:
 
 Screens are built from the [Figma design](https://www.figma.com/design/OGxxRurTzTieSCWTa3WhJ2/Untitled) and wired with [React Navigation](https://reactnavigation.org/) (native stack).
 
-| Screen      | File                                                                    | Notes                                                                                           |
-| ----------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Splash      | [`SplashScreen.tsx`](./src/screens/SplashScreen.tsx)                    | Routes first-time users to Language, returning users to Permissions or Camera.                  |
-| Language    | [`LanguageScreen.tsx`](./src/screens/LanguageScreen.tsx)                | Applies and saves the chosen language immediately.                                              |
-| Onboarding  | [`OnboardingScreen.tsx`](./src/screens/onboarding/OnboardingScreen.tsx) | Three steps driven by the `step` route param; Skip jumps to Permissions.                        |
-| Permissions | [`PermissionsScreen.tsx`](./src/screens/PermissionsScreen.tsx)          | Requests camera and location via `react-native-permissions`; opens Settings if blocked.         |
-| Camera      | [`CameraScreen.tsx`](./src/screens/camera/CameraScreen.tsx)             | UI only for now; the location stamp uses [`sampleData.ts`](./src/screens/camera/sampleData.ts). |
+| Screen       | File                                                                    | Notes                                                                                   |
+| ------------ | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Splash       | [`SplashScreen.tsx`](./src/screens/SplashScreen.tsx)                    | Routes first-time users to Language, returning users to Permissions or Camera.          |
+| Language     | [`LanguageScreen.tsx`](./src/screens/LanguageScreen.tsx)                | Applies and saves the chosen language immediately.                                      |
+| Onboarding   | [`OnboardingScreen.tsx`](./src/screens/onboarding/OnboardingScreen.tsx) | Three steps driven by the `step` route param; Skip jumps to Permissions.                |
+| Permissions  | [`PermissionsScreen.tsx`](./src/screens/PermissionsScreen.tsx)          | Requests camera and location via `react-native-permissions`; opens Settings if blocked. |
+| Camera       | [`CameraScreen.tsx`](./src/screens/camera/CameraScreen.tsx)             | Live camera with GPS stamp; see [Camera](#camera).                                      |
+| Photo viewer | [`PhotoViewerScreen.tsx`](./src/screens/PhotoViewerScreen.tsx)          | Full-screen photo with Share and Delete.                                                |
+| Storage      | [`StorageScreen.tsx`](./src/screens/StorageScreen.tsx)                  | Grid of photos saved in the app.                                                        |
+| Settings     | [`SettingsScreen.tsx`](./src/screens/SettingsScreen.tsx)                | Stamp fields, language, shutter sound (Android), photo quality, 12h/24h time.           |
+| Template     | [`TemplateScreen.tsx`](./src/screens/TemplateScreen.tsx)                | Classic, Compact, or Minimal stamp layout.                                              |
 
 Onboarding is marked complete once the user reaches the Camera screen, so later launches skip straight past it.
+
+## Camera
+
+The camera uses [VisionCamera](https://github.com/mrousavy/react-native-vision-camera) v5 (built on [Nitro Modules](https://nitro.margelo.com/)). Live GPS and address lookup use [`react-native-nitro-geolocation`](https://github.com/jingjing2222/react-native-nitro-geolocation), which calls the platform geocoder (Android `Geocoder`, iOS `CLGeocoder`), so no API key is needed.
+
+When a photo is taken ([`captureStampedPhoto.ts`](./src/camera/captureStampedPhoto.ts)):
+
+1. The photo is captured and converted to upright pixels (orientation and mirroring applied).
+2. The stamp is drawn onto the full-resolution photo with [Skia](https://shopify.github.io/react-native-skia/) ([`burnStamp.ts`](./src/camera/burnStamp.ts)), using the same fonts and layout as the on-screen stamp.
+3. GPS position, accuracy, altitude, and capture time are written to EXIF ([`exif.ts`](./src/camera/exif.ts)).
+4. The file is saved in the app's private `photos` folder and copied to the phone's gallery in a **ProofPin** album.
+
+Both the on-screen stamp and the burned-in stamp are built from one stamp model ([`stamp.ts`](./src/camera/stamp.ts)), so they always show the same content.
+
+Working: live preview, shutter, self-timer (off/3s/10s), flash (off/on/auto), front/back switch, zoom presets (ultra-wide when the device has one, 1x, 2x), grid, tap to focus, Share Photo mode, Preview, Storage, Settings, and Template.
+
+Not built yet (they show "Coming soon"): custom notes, Edit Area, Video, and Reports.
 
 ## Fonts and Icons
 
@@ -89,7 +110,9 @@ npx react-native-asset
 
 [`patch-package`](https://github.com/ds300/patch-package) applies the patches in [`patches/`](./patches) automatically on `npm install` (via the `postinstall` script).
 
-- `react-native-safe-area-context@5.5.2` — removes a legacy-architecture call to `uiManager.uiImplementation`, which no longer exists in React Native 0.89 and breaks the Android build.
+- `react-native-safe-area-context@5.5.2`:
+  - Android: removes a legacy-architecture call to `uiManager.uiImplementation`, which no longer exists in React Native 0.89.
+  - iOS: imports `RCTUIManagerObserverCoordinator.h` as `<React/…>`, because React Native 0.89 ships React as a prebuilt framework.
 
 `android/build.gradle` also sets `kspVersion = "2.3.15"`. AsyncStorage's built-in KSP version lookup doesn't cover Kotlin 2.3, and without this override the Android build fails.
 

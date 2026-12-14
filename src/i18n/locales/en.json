@@ -55,7 +55,6 @@
   },
   "camera": {
     "timer": "Timer",
-    "flash": "Flash off",
     "note": "Add note",
     "grid": "Grid",
     "switchCamera": "Switch camera",
@@ -75,6 +74,90 @@
     "editArea": "Edit Area",
     "storage": "Storage",
     "template": "Template",
-    "shutter": "Take photo"
+    "shutter": "Take photo",
+    "flashModes": {
+      "off": "Flash off",
+      "on": "Flash on",
+      "auto": "Flash auto"
+    },
+    "timerModes": {
+      "0": "Timer off",
+      "3": "3-second timer",
+      "10": "10-second timer"
+    },
+    "gpsSearching": "SEARCHING GPS…",
+    "gpsWeak": "GPS • ±{{accuracy}}m",
+    "locating": "Locating…",
+    "defaultNote": "Captured by Proof Pin",
+    "saving": "Saving photo…",
+    "saved": "Photo saved",
+    "savedAppOnly": "Saved in the app. Couldn't add it to the gallery.",
+    "saveFailed": "Couldn't save the photo. Please try again.",
+    "comingSoon": "Coming soon",
+    "cancelTimer": "Cancel timer",
+    "noPermissionTitle": "Camera access is off",
+    "noPermissionBody": "Allow camera and location access to capture location-stamped photos.",
+    "openPermissions": "Review permissions",
+    "noDevice": "No camera available on this device.",
+    "templateNew": "New",
+    "preparing": "Preparing camera…",
+    "cameraError": "The camera stopped unexpectedly. Please try again."
+  },
+  "viewer": {
+    "title": "Photo",
+    "share": "Share",
+    "delete": "Delete",
+    "deleteTitle": "Delete photo?",
+    "deleteBody": "This removes the photo from ProofPin. Copies in your gallery are kept.",
+    "cancel": "Cancel",
+    "close": "Close"
+  },
+  "storage": {
+    "title": "Storage",
+    "empty": "No photos yet. Photos you capture appear here.",
+    "count_one": "{{count}} photo",
+    "count_other": "{{count}} photos"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "stampFields": "Stamp details",
+    "fields": {
+      "address": "Address",
+      "coordinates": "GPS coordinates",
+      "datetime": "Date and time",
+      "note": "Note"
+    },
+    "general": "General",
+    "language": "Language",
+    "shutterSound": "Shutter sound",
+    "quality": "Photo quality",
+    "qualities": {
+      "balanced": "Balanced",
+      "high": "High"
+    },
+    "qualityHint": {
+      "balanced": "Smaller files, faster saving",
+      "high": "Full resolution, larger files"
+    },
+    "timeFormat": "Time format",
+    "timeFormats": {
+      "12h": "12-hour",
+      "24h": "24-hour"
+    }
+  },
+  "template": {
+    "title": "Stamp template",
+    "names": {
+      "classic": "Classic",
+      "compact": "Compact",
+      "minimal": "Minimal"
+    },
+    "descriptions": {
+      "classic": "Full card with address, coordinates, date and note",
+      "compact": "One line with place, coordinates and time",
+      "minimal": "Just coordinates and time, no background"
+    },
+    "done": "Done"
   }
 }

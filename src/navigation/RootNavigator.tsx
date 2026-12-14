@@ -4,6 +4,10 @@ import CameraScreen from '../screens/camera/CameraScreen';
 import LanguageScreen from '../screens/LanguageScreen';
 import OnboardingScreen from '../screens/onboarding/OnboardingScreen';
 import PermissionsScreen from '../screens/PermissionsScreen';
+import PhotoViewerScreen from '../screens/PhotoViewerScreen';
+import SettingsScreen from '../screens/SettingsScreen';
+import StorageScreen from '../screens/StorageScreen';
+import TemplateScreen from '../screens/TemplateScreen';
 import SplashScreen from '../screens/SplashScreen';
 import { colors } from '../theme';
 import type { RootStackParamList } from './types';
@@ -39,6 +43,21 @@ function RootNavigator() {
           animation: 'fade',
           contentStyle: { backgroundColor: colors.dark.background },
         }}
+      />
+      <Stack.Screen
+        name="PhotoViewer"
+        component={PhotoViewerScreen}
+        options={{
+          animation: 'fade',
+          contentStyle: { backgroundColor: colors.dark.background },
+        }}
+      />
+      <Stack.Screen name="Storage" component={StorageScreen} />
+      <Stack.Screen name="Settings" component={SettingsScreen} />
+      <Stack.Screen
+        name="Template"
+        component={TemplateScreen}
+        options={{ animation: 'slide_from_bottom' }}
       />
     </Stack.Navigator>
   );
