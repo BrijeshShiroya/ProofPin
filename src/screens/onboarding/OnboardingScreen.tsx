@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import {
+  Image,
   Pressable,
   StatusBar,
   StyleSheet,
@@ -10,6 +11,10 @@ import {
 import { useTranslation } from 'react-i18next';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import appIcon from '../../assets/images/app-icon.png';
+import onboarding1 from '../../assets/images/onboarding-1.jpg';
+import onboarding2 from '../../assets/images/onboarding-2.jpg';
+import onboarding3 from '../../assets/images/onboarding-3.jpg';
 import Icon from '../../components/Icon';
 import PrimaryButton from '../../components/PrimaryButton';
 import type {
@@ -19,9 +24,21 @@ import type {
 import { colors, shadows, typography } from '../../theme';
 
 const STEPS = [
-  { title: 'onboarding.step1.title', body: 'onboarding.step1.body' },
-  { title: 'onboarding.step2.title', body: 'onboarding.step2.body' },
-  { title: 'onboarding.step3.title', body: 'onboarding.step3.body' },
+  {
+    title: 'onboarding.step1.title',
+    body: 'onboarding.step1.body',
+    image: onboarding1,
+  },
+  {
+    title: 'onboarding.step2.title',
+    body: 'onboarding.step2.body',
+    image: onboarding2,
+  },
+  {
+    title: 'onboarding.step3.title',
+    body: 'onboarding.step3.body',
+    image: onboarding3,
+  },
 ] as const;
 
 const LAST_STEP = (STEPS.length - 1) as OnboardingStep;
@@ -74,7 +91,11 @@ function OnboardingScreen({
       <StatusBar barStyle="dark-content" />
       <View style={styles.header}>
         <View style={styles.brand}>
-          <View style={styles.brandMark} />
+          <Image
+            accessibilityIgnoresInvertColors
+            source={appIcon}
+            style={styles.brandMark}
+          />
           <Text style={styles.brandName}>ProofPin</Text>
         </View>
         {!isLastStep && (
@@ -91,7 +112,16 @@ function OnboardingScreen({
 
       <View style={styles.heroArea}>
         <View style={styles.heroMeasure} onLayout={onHeroAreaLayout}>
-          {heroSize && <View style={[styles.hero, heroSize]} />}
+          {heroSize && (
+            <View style={[styles.hero, heroSize]}>
+              <Image
+                accessibilityIgnoresInvertColors
+                resizeMode="contain"
+                source={STEPS[step].image}
+                style={styles.heroImage}
+              />
+            </View>
+          )}
         </View>
       </View>
 
@@ -148,10 +178,7 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   brandMark: {
-    backgroundColor: colors.surface,
-    borderColor: colors.outlineSubtle,
     borderRadius: 8,
-    borderWidth: 1,
     height: 32,
     width: 32,
   },
@@ -184,6 +211,11 @@ const styles = StyleSheet.create({
     borderRadius: 28,
     borderWidth: 1,
     boxShadow: shadows.raised,
+    overflow: 'hidden',
+  },
+  heroImage: {
+    height: '100%',
+    width: '100%',
   },
   footer: {
     gap: 24,
