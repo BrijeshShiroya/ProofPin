@@ -2,7 +2,13 @@ import { StyleSheet, Text, type StyleProp, type TextStyle } from 'react-native';
 
 import { fonts } from '../theme';
 
-/** Material Symbols Outlined codepoints (from the font's official codepoints file). */
+/**
+ * Material Symbols Outlined codepoints (from the font's official codepoints file).
+ *
+ * The bundled MaterialSymbols*.ttf files are subset to exactly these glyphs to
+ * keep the app small. When adding an icon, re-subset from the full upstream fonts:
+ *   pyftsubset <full>.ttf --unicodes=<all codepoints below> --layout-features='*' --output-file=<file>.ttf
+ */
 const GLYPHS = {
   arrow_back: '\ue5c4',
   arrow_forward: '\ue5c8',

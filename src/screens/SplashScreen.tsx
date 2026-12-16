@@ -13,7 +13,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { version } from '../../package.json';
 import appIcon from '../assets/images/app-icon.png';
-import streetMap from '../assets/images/street-map.png';
+import streetMap from '../assets/images/street-map.jpg';
 import type { RootStackScreenProps } from '../navigation/types';
 import { isOnboardingComplete } from '../services/onboarding';
 import { allGranted, checkPermissions } from '../services/permissions';
